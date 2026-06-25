@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Zachary Martin 👋
 
-<!--
-**zachmartin1997-star/zachmartin1997-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | U.S. Navy Veteran | Building software one project at a time.
 
-Here are some ideas to get you started:
+I'm an Operations Specialist First Class (OS1) with over 8 years of experience operating mission-critical systems, analyzing real-time information, leading teams, and solving complex operational problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing a Bachelor of Science in Computer Science while completing the Boot.dev software engineering curriculum.
+
+## 🚀 Current Focus
+
+- Python
+- Object-Oriented Programming
+- Git & GitHub
+- Data Structures
+- Algorithms
+
+## 🎯 Current Goal
+
+Transition into a technical role where I can combine software development with my background in operations and systems.
+
+## 📚 Upcoming Projects
+
+- Operations Log Analyzer
+- Watchbill Scheduler
+- Personnel Qualification Tracker
+- Mission Planning Utility
+
+Always learning.
